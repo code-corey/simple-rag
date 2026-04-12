@@ -1,14 +1,23 @@
 [project]
 name = "simple-rag"
 version = "0.1.0"
-description = "Add your description here"
+description = "Local folder RAG system (FastAPI + Milvus + SQLite + React)"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "chromadb>=1.5.7",
-    "langchain>=1.2.15",
-    "langchain-community>=0.4.1",
-    "langchain-huggingface>=1.2.1",
+    "cryptography>=45.0.0",
+    "fastapi>=0.115.0",
+    "httpx>=0.28.0",
+    "langchain>=0.3.0",
+    "openai>=1.60.0",
+    "pandas>=2.2.0",
+    "pydantic-settings>=2.6.0",
+    "pymilvus>=2.5.0",
+    "python-docx>=1.1.0",
+    "python-multipart>=0.0.12",
     "sentence-transformers>=5.4.0",
-    "streamlit>=1.56.0",
+    "sqlalchemy>=2.0.0",
+    "uvicorn[standard]>=0.30.0",
+    "xlrd>=2.0.1",
+    "openpyxl>=3.1.0",
 ]
